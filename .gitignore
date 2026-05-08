@@ -1,0 +1,13 @@
+img/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# AWS installer
+aws/
+awscliv2.zip
+
+#env vars
+.env
